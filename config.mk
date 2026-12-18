@@ -57,7 +57,7 @@ PACKAGES += mjpg-streamer
 PACKAGES += madplay
 
 # JavaScript
-PACKAGES += node
+PACKAGES += t2-node
 PACKAGES += tessel-app
 
 # Python
